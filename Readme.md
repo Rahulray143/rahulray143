@@ -24,7 +24,7 @@
 
 ### 🚀 About Me
 
-I am a **final-year Biomedical Engineering student** with strong hands-on experience in **medical imaging, neuroimaging workflows, and clinical biomedical equipment**.  
+I am a **Biomedical Engineering student** with strong hands-on experience in **medical imaging, neuroimaging workflows, and clinical biomedical equipment**.  
 My interests lie at the intersection of **MRI image processing, brain morphometric analysis, embedded healthcare systems, and medical device engineering**.
 
 - 🎓 B.E. Biomedical Engineering  
@@ -163,4 +163,4 @@ My interests lie at the intersection of **MRI image processing, brain morphometr
 
 ---
 
-
+# Thank You Buddyyyyy😻
